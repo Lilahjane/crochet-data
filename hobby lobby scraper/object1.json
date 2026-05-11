@@ -1,0 +1,354 @@
+{
+    "sku": "331769",
+    "images": [
+        {
+            "url": "https://cdn.media.amplience.net/s/hobbylobby/331769-96097-02142025-IMGSET"
+        }
+    ],
+    "variantUrl": "/yarn-needle-art/yarn-tools/yarn/353-menthe---i-love-this-yarn/p/96097",
+    "daysOnline": 4147,
+    "variant.price": 4.99,
+    "sku.discountedPrice": 3.49,
+    "sku.discountName": "30% Off All Yarn",
+    "on_sale": true,
+    "isNew": false,
+    "isInStock": true,
+    "variantPicker": [
+        "Color"
+    ],
+    "color": "353 Menthe",
+    "yarn-content": [
+        "Acrylic"
+    ],
+    "backInStockEligible": true,
+    "product-unit": "each",
+    "onlineStatus": "ACTIVE",
+    "name": "353 Menthe - I Love This Yarn",
+    "ormd": false,
+    "article-number": "100",
+    "details": "\u003cul style=\"list-style-type: circle;\"\u003e\n\u003cli\u003eContent: 100% Acrylic\u003c/li\u003e\n\u003cli\u003eColor: Green\u003c/li\u003e\n\u003cli\u003eColor Code: 353 Menthe\u003c/li\u003e\n\u003cli\u003eYarn Weight:\u0026nbsp;4 - Medium\u003c/li\u003e\n\u003cli\u003eRecommended Knitting Needles:\u0026nbsp;5mm (USA Size: 8 - UK Size: 6)\u003c/li\u003e\n\u003cli\u003eKnit Gauge:\u0026nbsp;18 Stitches x 23 Rows = 4\" x 4\"\u003c/li\u003e\n\u003cli\u003eRecommended Crochet Hook:\u0026nbsp;5.5mm (USA Size: I-9 - UK Size: 5)\u003c/li\u003e\n\u003cli\u003eCrochet Gauge:\u0026nbsp;12 Single Crochet x 15 Rows = 4\" x 4\"\u003c/li\u003e\n\u003cli\u003eSkein Weight:\u0026nbsp;7 Ounces\u003c/li\u003e\n\u003cli\u003eSkein Yardage:\u0026nbsp;355 Yards\u003c/li\u003e\n\u003cli\u003eQuantity: 1\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eCare:\u0026nbsp;\u003c/p\u003e\n\u003cul style=\"list-style-type: circle;\"\u003e\n\u003cli\u003eMachine Wash, Warm\u003c/li\u003e\n\u003cli\u003eMachine Dry\u003c/li\u003e\n\u003cli\u003eDo Not Iron\u003c/li\u003e\n\u003cli\u003eDo Not Bleach\u003c/li\u003e\n\u003cli\u003eDry Cleanable, Any Solvent\u003c/li\u003e\n\u003c/ul\u003e",
+    "excludeFreeShipping": false,
+    "yarn-weight": "4 - Medium",
+    "assorted": false,
+    "fiber": "100% Acrylic",
+    "product-online-date": "2015-01-01T00:00:01.000Z",
+    "availability": "BOTH",
+    "brand": "I Love this Yarn",
+    "color-family": "green",
+    "vendor-sku": "100/353",
+    "approvalStatus": true,
+    "yourPrice": false,
+    "productID": "63498b1b-d173-45c5-874d-d437fdbb8b42",
+    "productKey": "YN20120",
+    "lastModifiedAt": "2026-05-10T05:11:13.365Z",
+    "productName": "I Love This Yarn",
+    "picker": [
+        {
+            "color": "111 Hot Orchid",
+            "variantKey": "139108"
+        },
+        {
+            "color": "112 Ocean",
+            "variantKey": "139109"
+        },
+        {
+            "color": "113 Mango",
+            "variantKey": "139110"
+        },
+        {
+            "color": "10 White",
+            "variantKey": "35682"
+        },
+        {
+            "color": "20 Ivory",
+            "variantKey": "35683"
+        },
+        {
+            "color": "30 Black",
+            "variantKey": "35684"
+        },
+        {
+            "color": "40 Red",
+            "variantKey": "35685"
+        },
+        {
+            "color": "50 Cranberry",
+            "variantKey": "35686"
+        },
+        {
+            "color": "60 Aubergine",
+            "variantKey": "35687"
+        },
+        {
+            "color": "70 Soft Blue",
+            "variantKey": "35688"
+        },
+        {
+            "color": "80 Royal",
+            "variantKey": "35689"
+        },
+        {
+            "color": "90 Navy",
+            "variantKey": "35690"
+        },
+        {
+            "color": "100 Pink",
+            "variantKey": "35879"
+        },
+        {
+            "color": "110 Turquoise",
+            "variantKey": "35880"
+        },
+        {
+            "color": "120 Medium Blue",
+            "variantKey": "35881"
+        },
+        {
+            "color": "130 Dark Olive",
+            "variantKey": "35882"
+        },
+        {
+            "color": "160 Brown",
+            "variantKey": "35883"
+        },
+        {
+            "color": "180 Forest Green",
+            "variantKey": "35885"
+        },
+        {
+            "color": "350 Hot Rose",
+            "variantKey": "35886"
+        },
+        {
+            "color": "190 Light Gray",
+            "variantKey": "35887"
+        },
+        {
+            "color": "200 Gray Mist",
+            "variantKey": "35888"
+        },
+        {
+            "color": "220 Coffee",
+            "variantKey": "35889"
+        },
+        {
+            "color": "250 Dark Country Blue",
+            "variantKey": "35890"
+        },
+        {
+            "color": "240 Linen",
+            "variantKey": "35905"
+        },
+        {
+            "color": "150 Toasted Almond",
+            "variantKey": "35906"
+        },
+        {
+            "color": "260 Light Sage",
+            "variantKey": "35908"
+        },
+        {
+            "color": "320 Sea Blue",
+            "variantKey": "35909"
+        },
+        {
+            "color": "270 Fire Red",
+            "variantKey": "35910"
+        },
+        {
+            "color": "330 Yellow",
+            "variantKey": "35911"
+        },
+        {
+            "color": "210 Antique White",
+            "variantKey": "35912"
+        },
+        {
+            "color": "340 Buttercup",
+            "variantKey": "35913"
+        },
+        {
+            "color": "290 Orchid",
+            "variantKey": "35942"
+        },
+        {
+            "color": "300 Grape",
+            "variantKey": "35943"
+        },
+        {
+            "color": "310 Peacock",
+            "variantKey": "35944"
+        },
+        {
+            "color": "280 Periwinkle",
+            "variantKey": "35945"
+        },
+        {
+            "color": "230 Light Peach",
+            "variantKey": "35946"
+        },
+        {
+            "color": "102 Soft Pink",
+            "variantKey": "36020"
+        },
+        {
+            "color": "152 Terra Cotta",
+            "variantKey": "36105"
+        },
+        {
+            "color": "154 Burnt Pumpkin",
+            "variantKey": "36106"
+        },
+        {
+            "color": "156 Sungold",
+            "variantKey": "36107"
+        },
+        {
+            "color": "103 Antique Teal",
+            "variantKey": "36109"
+        },
+        {
+            "color": "788 Limelight",
+            "variantKey": "36446"
+        },
+        {
+            "color": "796 Cream",
+            "variantKey": "36651"
+        },
+        {
+            "color": "201 Grey Beard",
+            "variantKey": "36653"
+        },
+        {
+            "color": "292 Amethyst",
+            "variantKey": "36654"
+        },
+        {
+            "color": "797 Light Taupe",
+            "variantKey": "36655"
+        },
+        {
+            "color": "293 Purple",
+            "variantKey": "36656"
+        },
+        {
+            "color": "101 Rosy Cheeks",
+            "variantKey": "36658"
+        },
+        {
+            "color": "96 Stonewash",
+            "variantKey": "37073"
+        },
+        {
+            "color": "98 Dark Denim",
+            "variantKey": "37074"
+        },
+        {
+            "color": "294 Mixed Berry",
+            "variantKey": "37139"
+        },
+        {
+            "color": "181 Jelly Bean",
+            "variantKey": "37140"
+        },
+        {
+            "color": "359 Lemon Ice",
+            "variantKey": "41834"
+        },
+        {
+            "color": "36 Arctic Ice",
+            "variantKey": "43414"
+        },
+        {
+            "color": "354 Tropical Pink",
+            "variantKey": "43418"
+        },
+        {
+            "color": "364 Glacier",
+            "variantKey": "43431"
+        },
+        {
+            "color": "12 Spa",
+            "variantKey": "81040492"
+        },
+        {
+            "color": "72 Cinnamon",
+            "variantKey": "81087755"
+        },
+        {
+            "color": "74 Blue Spruce",
+            "variantKey": "81087766"
+        },
+        {
+            "color": "75 Clover",
+            "variantKey": "81087767"
+        },
+        {
+            "color": "76 Cherry Blossom",
+            "variantKey": "81087768"
+        },
+        {
+            "color": "950 Pink Neon",
+            "variantKey": "96083"
+        },
+        {
+            "color": "952 Orange Neon",
+            "variantKey": "96085"
+        },
+        {
+            "color": "356 Desert Glaze",
+            "variantKey": "96092"
+        },
+        {
+            "color": "357 Keylime",
+            "variantKey": "96093"
+        },
+        {
+            "color": "353 Menthe",
+            "variantKey": "96097"
+        }
+    ],
+    "pdpUrl": "/yarn-needle-art/yarn-tools/yarn/i-love-this-yarn/p/yn20120",
+    "activeVariantCount": 66,
+    "product.isNew": false,
+    "product.isInStock": true,
+    "product.discountNames": [
+        "30% Off All Yarn",
+        "30% Off All Yarn"
+    ],
+    "product.description": "\u003cp\u003eTake your knitting and crochet skills to a new level of softness with this I Love This Yarn. Featuring a gorgeous color, this yarn is perfect for hats, scarves, shawls, sweaters, afghans, and much more. Make a one-of-a-kind creation with this beautiful yarn!\u003c/p\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eNote: We are aware of the importance of dye lots and make every effort to pull the same dye lot on orders for multiple skeins of yarn; however, we are unable to guarantee all skeins will be the same dye lot.\u003c/p\u003e",
+    "product.daysOnline": 4147,
+    "categories": {
+        "lvl0": [
+            "Yarn \u0026 Needle Art"
+        ],
+        "lvl1": [
+            "Yarn \u0026 Needle Art \u003e Yarn \u0026 Tools"
+        ],
+        "lvl2": [
+            "Yarn \u0026 Needle Art \u003e Yarn \u0026 Tools \u003e Yarn"
+        ]
+    },
+    "department": "Yarn \u0026 Needle Art",
+    "category": "Yarn \u0026 Tools",
+    "subcategory": "Yarn",
+    "categoryKeys": [
+        "5",
+        "5-126",
+        "5-126-1001"
+    ],
+    "categoryNames": [
+        "Yarn \u0026 Needle Art",
+        "Yarn \u0026 Tools",
+        "Yarn"
+    ],
+    "product.lowestOriginalPrice": 4.99,
+    "product.highestOriginalPrice": 4.99,
+    "product.lowestPrice": 3.49,
+    "product.highestPrice": 4.99,
+    "product.lowestDiscountedPrice": 3.49,
+    "product.highestDiscountedPrice": 3.49,
+    "ratings.count": 1430,
+    "ratings.average": 4.4993,
+    "objectID": "96097"
+}
